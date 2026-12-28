@@ -1,0 +1,15 @@
+export type AppRoute =
+  | 'dashboard'
+  | 'passwords'
+  | 'password-details'
+  | 'add-password'
+  | 'edit-password'
+  | 'generator'
+  | 'notes'
+  | 'identities'
+  | 'categories'
+  | 'favorites'
+  | 'security'
+  | 'import-export'
+  | 'settings'
+  | 'about';
